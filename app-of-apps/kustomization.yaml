@@ -1,0 +1,11 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+commonLabels:
+  rhtap/gitops: cluster-test-oct17-1
+  janus-idp.io/tekton: cluster-test-oct17-1
+  backstage.io/kubernetes-id: cluster-test-oct17-1
+  backstage.io/kubernetes-namespace: lucas
+  app.kubernetes.io/part-of: cluster-test-oct17-1
+resources:
+  - application-dev.yaml
+  - application-tekton.yaml
